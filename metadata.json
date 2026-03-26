@@ -1,0 +1,5 @@
+{
+  "name": "Plex AP Automation",
+  "description": "3-way matching application for Plex Manufacturing Cloud",
+  "requestFramePermissions": []
+}
